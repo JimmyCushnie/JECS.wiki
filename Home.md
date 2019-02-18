@@ -20,7 +20,7 @@ The benefits of SUCC do come with some drawbacks.
 * **SUCC is not fast.**<sup>1</sup> SUCC makes heavy use of reflection in order to gracefully handle whatever type of data is thrown at it. In particular, working with non-array collections will compile generic methods at runtime. SUCC is fast enough for its intended usage in configuration files, but if you need to save megabytes of data, it is not ideal.
 * **SUCC is not type safe.** SUCC will happily save a value as an int and then later load it as a string. This is the cost of SUCC's lean file formatting; there's no room for specifying the type. Thankfully, this is rarely an issue; typically, you will know what the type is when you save a value, so you know what type to load it as in the future.
 
----
+------
 
 <sup> 1. Not that it *shouldn't* be fast - pull requests that improve performance are very welcome! </sup>
 
