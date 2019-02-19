@@ -1,4 +1,4 @@
-## Pages
+## Table of Contents
 
 * [Home](https://github.com/JimmyCushnie/SUCC/wiki/)
 * [Installing](https://github.com/JimmyCushnie/SUCC/wiki/Installing)
