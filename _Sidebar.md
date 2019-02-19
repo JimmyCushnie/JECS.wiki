@@ -1,3 +1,5 @@
+## Pages
+
 * [Home](https://github.com/JimmyCushnie/SUCC/wiki/)
 * [Installing](https://github.com/JimmyCushnie/SUCC/wiki/Installing)
 * [Getting Started](https://github.com/JimmyCushnie/SUCC/wiki/Getting-Started)
