@@ -5,6 +5,7 @@
 * [Getting Started](https://github.com/JimmyCushnie/SUCC/wiki/Getting-Started)
 * **Advanced Usage**
     * [Additional DataFile Options](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Options)
+    * [Utilities](https://github.com/JimmyCushnie/SUCC/wiki/Utilities)
     * [File Style](https://github.com/JimmyCushnie/SUCC/wiki/File-Style)
     * [Adding Custom Base Types](https://github.com/JimmyCushnie/SUCC/wiki/Adding-Custom-Base-Types)
     * [Custom Complex Type Rules](https://github.com/JimmyCushnie/SUCC/wiki/Custom-Complex-Type-Rules)
