@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Home](https://github.com/JimmyCushnie/SUCC/wiki/)
+* [Overview](https://github.com/JimmyCushnie/SUCC/wiki/Overview)
 * [Installing](https://github.com/JimmyCushnie/SUCC/wiki/Installing)
 * [Getting Started](https://github.com/JimmyCushnie/SUCC/wiki/Getting-Started)
 * **Advanced Usage**
