@@ -62,6 +62,10 @@ var file = new ReadOnlyDataFile("test", autoReload: true);
 file.OnAutoReload += () => Console.WriteLine("test file was changed");
 ```
 
+### DeleteKey()
+
+`DataFile.DeleteKey(string key)` will delete all the data under the key `key` in the file.
+
 ### GetRawText() and GetRawLines()
 
 `DataFile.GetRawText()` returns a single string with all of the text of the file as it exists in memory. If the file has more than one line, it will contain newline characters.
