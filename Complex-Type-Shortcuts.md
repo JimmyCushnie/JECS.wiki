@@ -119,8 +119,8 @@ public class Cat
                 return new Cat() { Name = "Wiggles", Fuzziness = 3.5f };
             case "Mittens":
                 return new Cat() { Name = "Mittens", Fuzziness = 5f };
-            case "Al-Masih ad-Dajjal":
-                return new Cat() { Name = "المسيح الدجّال", Fuzziness = float.NegativeInfinity };
+            case "Agrat bat Mahlat":
+                return new Cat() { Name = "אגרת בת מחלת", Fuzziness = float.NegativeInfinity };
         }
 
         throw new Exception($"{catName} is not a valid cat name");
