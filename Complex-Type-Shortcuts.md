@@ -7,7 +7,7 @@ Shortcuts have two use cases:
 * shortcuts are easier to write that manually defining each property of a complex type
 * shortcuts can be used to set properties that SUCC can otherwise not access, like readonly fields or get-only properties
 
-### Property Shortcuts
+## Property Shortcuts
 
 If your type has a static, read-only property that returns a value of  that type, you can use it as a shortcut when writing configuration  files. For example, SUCC will parse the following two lists of [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)  exactly the same:
 
@@ -32,7 +32,7 @@ Vector List Two:
     - one               # see https://docs.unity3d.com/ScriptReference/Vector3-one.html
 ```
 
-### Constructor Shortcuts
+## Constructor Shortcuts
 
 You can use the constructor of a type as a shortcut when writing it.  To do this, separate the values you want to pass to the constructor with  commas, and encase the value with parenthesis. The following list of  Vector3s is parsed exactly the same as the two above:
 
@@ -51,7 +51,7 @@ Constructor shortcuts are a little finicky, because a type can have multiple con
 * if the type has only one constructor, that constructor is used
 * if the type has more than one constructor, the first constructor with the same number of parameters as those used in the shortcut is used.
 
-### Method Shortcuts
+## Method Shortcuts
 
 If your type has a static method which returns a value of that type,  you can use it as a shortcut and pass it parameters in the same way as  constructor shortcuts. Consider the following class:
 
@@ -94,7 +94,7 @@ Item1:
 Item2: Sequence(5)
 ```
 
-### Custom Shortcuts
+## Custom Shortcuts
 
 If SUCC detects a shortcut, but the given shortcut does not match any of the other shortcut types, it will attempt to treat it as a custom shortcut. Custom shortcuts can have any rules you want, which you specify in your code.
 

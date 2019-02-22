@@ -2,7 +2,7 @@ SUCC files have [pretty flexible formatting](https://github.com/JimmyCushnie/SUC
 
 Each `DataFile` has a `FileStyle`. This can be set the `DataFile` constructor or after the fact. If you don't specify a style for your file, it will use `FileStyle.Default` (which you can modify if you want).
 
-### IndentationInterval
+## IndentationInterval
 
 *Default:* `4`
 *Range:* `1 - infinity`
@@ -35,7 +35,7 @@ Colors:
     b: 0
 ```
 
-### SpacesAfterColon
+## SpacesAfterColon
 
 *Default:* `1`
 *Range:* `0 - infinity`
@@ -58,7 +58,7 @@ Number of Hips:2
 Number of Ears:2
 ```
 
-### SpacesAfterDash
+## SpacesAfterDash
 
 *Default:* `1`
 *Range:* `0 - infinity`
@@ -83,7 +83,7 @@ Beverages:
     -    orange juice
 ```
 
-### AlwaysQuoteStrings
+## AlwaysQuoteStrings
 
 *Default:* `false`
 *Range:* `true`, `false`
@@ -106,7 +106,7 @@ Strings:
     - "   spaces   "
 ```
 
-### BoolStyle
+## BoolStyle
 
 *Default:* `BoolStyle.true_false`
 *Range:* `BoolStyle.true_false`, `BoolStyle.yes_no`, `BoolStyle.y_n`
@@ -131,7 +131,7 @@ I hate Canada Geese: y
 I love Canada Geese: n
 ```
 
-### EnumStyle
+## EnumStyle
 
 *Default:* `EnumStyle.name`
 *Range:* `EnumStyle.name`, `EnumStyle.number`
@@ -160,7 +160,7 @@ user1 keyboard layout: 0
 user2 keyboard layout: 2
 ```
 
-### AlwaysArrayDictionaries
+## AlwaysArrayDictionaries
 
 *Default:* `false`
 *Range:* `true`, `false`

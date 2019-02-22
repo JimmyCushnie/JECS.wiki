@@ -1,4 +1,4 @@
-### ReadOnlyDataFile
+## ReadOnlyDataFile
 
 `ReadOnlyDataFile` is a version of `DataFile` without any of the functions that save data. It's good if you want your program to read a configuration file without accidentally changing it.
 
@@ -8,7 +8,7 @@ string testString = file.Get("key", "value"); // this is fine
 file.Set("key", "value"); // CS1061: 'ReadOnlyDataFile' does not contain a definition for 'Set'
 ```
 
-### Default Files
+## Default Files
 
 When you create a new `DataFile`, if that file does not already exist on disk, it will be created. By default this creates an empty file, but it can also create a file with text that you specify.
 
@@ -37,7 +37,7 @@ static DataFile Config = new DataFile("ProgramConfig", defaultFileText: ConfigDe
 static DataFile Config = new DataFile("ProgramConfig", defaultFile: "ConfigDefaultFile");
 ```
 
-### AutoSave
+## AutoSave
 
 Usually, when you change some data in a file, it will automatically save that data to disk. This behavior can be disabled if `DataFile.AutoSave` is false. If AutoSave is off, you will need to call `DataFile.SaveAllData()` manually.
 
@@ -51,7 +51,7 @@ file.SaveAllData(); // now 'number' is 5678 both in memory and on disk
 
 Note that all `DataFile` constructors have an option value for setting the starting state of `AutoSave`.
 
-### AutoReload
+## AutoReload
 
 By default, SUCC will ignore any changes to configuration files that happen while the program is running. However, if you turn `DataFile.AutoReload` to true, the `DataFile` will reload all its data from disk whenever the file is changed on disk. If `AutoReload` is false, you can still reload all data from disk by calling `DataFile.ReloadAllData` manually.
 
@@ -62,17 +62,17 @@ var file = new ReadOnlyDataFile("test", autoReload: true);
 file.OnAutoReload += () => Console.WriteLine("test file was changed");
 ```
 
-### DeleteKey()
+## DeleteKey()
 
 `DataFile.DeleteKey(string key)` will delete all the data under the key `key` in the file.
 
-### GetRawText() and GetRawLines()
+## GetRawText() and GetRawLines()
 
 `DataFile.GetRawText()` returns a single string with all of the text of the file as it exists in memory. If the file has more than one line, it will contain newline characters.
 
 `DataFile.GetRawLines()` returns an array of strings, each corresponding to a line in the file as it exists in memory. None of the strings will contain newline characters.
 
-### GetTopLevelKeys()
+## GetTopLevelKeys()
 
 Returns a string array containing each [top-level key](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) in the file. 
 
@@ -92,11 +92,11 @@ position:
 
 would return an array containing `"item1"`, `"list of things that suck"`, and `"position"`.
 
-### KeyExists(string key)
+## KeyExists(string key)
 
 Returns a boolean value to test if a top-level key exists in the file. Similar to calling `GetTopLevelKeys().Contains(string key)` but it's slightly faster.
 
-### Save/Get as Object
+## Save/Get as Object
 
 You can save or load an entire file as an object using the same rules as [Complex Types](https://github.com/JimmyCushnie/SUCC/wiki/Complex-Types) (i.e. they will respect [custom complex type rules](https://github.com/JimmyCushnie/SUCC/wiki/Custom-Complex-Type-Rules)). For example:
 
@@ -147,7 +147,7 @@ resultionY: 1080
 fullScreen: true
 ```
 
-### Save/Get as Dictionary
+## Save/Get as Dictionary
 
 Similar to Save/Get as Object, you can save and load an entire file as a Dictionary. There are a few restrictions on this, however:
 
@@ -181,7 +181,7 @@ You can later retrieve the saved dictionary with
 file.GetAsDictionary<string, int>();
 ```
 
-### Non-Generic Methods
+## Non-Generic Methods
 
 There are non-generic versions of `Get`, `Set`, `SaveAsObject`, and `SaveAsDictionary`. With these non-generic versions, you pass them a `System.Type` value instead of passing the type through generics.
 
