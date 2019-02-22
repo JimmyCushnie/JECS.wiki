@@ -2,11 +2,8 @@ If you've made something using SUCC, please [add it](https://github.com/JimmyCus
 
 ## Projects
 
-### [Piper's Quest](https://jimmycushnie.itch.io/pipers-quest)
-
+**[Piper's Quest](https://jimmycushnie.itch.io/pipers-quest)**  
 Jungle adventure game about a superpowered scientist sidekick. Made for Ludum Dare 43.
 
-### Unannounced Project from Mouse Hat Games
-
+**Unannounced Project from Mouse Hat Games**  
 The game SUCC was created for. Coming soon!
-
