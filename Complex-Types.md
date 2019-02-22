@@ -7,6 +7,7 @@ SUCC will save all the members of a complex type that meet the following criteri
 * the member can be both read and written to
 * the member is public or has `SUCC.DoSaveAttribute` defined - see [Custom Complex Type Rules](https://github.com/JimmyCushnie/SUCC/wiki/Custom-Complex-Type-Rules)
 * the member does not have `SUCC.DontSaveAttribute` defined - see [Custom Complex Type Rules](https://github.com/JimmyCushnie/SUCC/wiki/Custom-Complex-Type-Rules)
+* the member is not an [indexer](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/using-indexers)
 
 These members will be saved as child key nodes in the SUCC file, using the name of the member for the key.
 
