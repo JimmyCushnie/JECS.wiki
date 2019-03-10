@@ -185,4 +185,4 @@ file.GetAsDictionary<string, int>();
 
 There are non-generic versions of `Get`, `Set`, `SaveAsObject`, and `SaveAsDictionary`. With these non-generic versions, you pass them a `System.Type` value instead of passing the type through generics.
 
-You will probably never need to use these methods. They are only included here for completeness.
+You will probably never need to use these methods. Use the generics wherever possible; they make for much neater code.
