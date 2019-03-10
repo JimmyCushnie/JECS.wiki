@@ -4,7 +4,7 @@ Each `DataFile` has a `FileStyle`. This can be set the `DataFile` constructor or
 
 ## IndentationInterval
 
-*Default:* `4`
+*Default:* `4`  
 *Range:* `1 - infinity`
 
 The number of spaces that make up an indentation in a file. See [File Structure](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) for more details.
@@ -37,7 +37,7 @@ Colors:
 
 ## SpacesAfterColon
 
-*Default:* `1`
+*Default:* `1`  
 *Range:* `0 - infinity`
 
 The number of spaces after the colon in key nodes that have a value. See [File Structure](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) for more details.
@@ -60,7 +60,7 @@ Number of Ears:2
 
 ## SpacesAfterDash
 
-*Default:* `1`
+*Default:* `1`  
 *Range:* `0 - infinity`
 
 The number of spaces after the dash in list nodes that have a value. See [File Structure](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) for more details.
@@ -85,7 +85,7 @@ Beverages:
 
 ## AlwaysQuoteStrings
 
-*Default:* `false`
+*Default:* `false`  
 *Range:* `true`, `false`
 
 Strings saved by SUCC can be "quoted" when saved in a file and the quotes will be ignored when the file is read. See [Base Types#String](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types#String) for more details. If `AlwaysQuoteStrings` is true, saved strings will be always be "quoted." Otherwise, saved strings will only be quoted when necessary to preserve that data.
@@ -108,32 +108,40 @@ Strings:
 
 ## BoolStyle
 
-*Default:* `BoolStyle.true_false`
-*Range:* `BoolStyle.true_false`, `BoolStyle.yes_no`, `BoolStyle.y_n`
+*Default:* `BoolStyle.true_false`  
+*Range:* `BoolStyle.true_false`, `BoolStyle.on_off`, `BoolStyle.yes_no`, `BoolStyle.y_n`
 
 Bools can be read by SUCC in a couple different ways. See [Base Types#Boolean](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types#Boolean) for more details. This property controls how they are saved.
 
 ```
 # This file was saved with BoolStyle set to BoolStyle.true_false
-I hate Canada Geese: true
-I love Canada Geese: false
+I love ice cream: true
+I hate ice cream: false
 ```
 
 ```
+# This file was saved with BoolStyle set to BoolStyle.on_off
+I love ice cream: on
+I hate ice cream: off
+```
+
+
+
+```
 # This file was saved with BoolStyle set to BoolStyle.yes_no
-I hate Canada Geese: yes
-I love Canada Geese: no
+I love ice cream: yes
+I hate ice cream: no
 ```
 
 ```
 # This file was saved with BoolStyle set to BoolStyle.y_n
-I hate Canada Geese: y
-I love Canada Geese: n
+I love ice cream: y
+I hate ice cream: n
 ```
 
 ## EnumStyle
 
-*Default:* `EnumStyle.name`
+*Default:* `EnumStyle.name`  
 *Range:* `EnumStyle.name`, `EnumStyle.number`
 
 Enums can be read by SUCC as either their name or the number representing their underlying type. See [Base Types#Enum](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types) for more details. This property controls how they are saved.
@@ -162,7 +170,7 @@ user2 keyboard layout: 2
 
 ## AlwaysArrayDictionaries
 
-*Default:* `false`
+*Default:* `false`  
 *Range:* `true`, `false`
 
 There are two ways SUCC can save and load dictionaries: the standard way, and as an array of `KeyValuePair`s. See [Collection Types#Dictionary](https://github.com/JimmyCushnie/SUCC/wiki/Collection-Types#Dictionary) for more information.

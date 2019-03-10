@@ -12,7 +12,7 @@ string1: Hello World
 string2: "Hello World"
 ```
 
-<sup>You can make strings always get quoted with [FileStyle.AlwaysQuoteStrings](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#alwaysquotestrings)  </sup>
+<sup>You can make strings always get quoted with [FileStyle.AlwaysQuoteStrings](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#alwaysquotestrings)  </sup>
 
 If a string contains newlines, it is serialized in a special way: the data line's value is set to `"""`, each line of the string is made a child data line, and one final data line is added with the value `"""`.
 
@@ -85,15 +85,15 @@ Note that floats in SUCC do NOT allow scientific notation (i.e. you must use `0.
 
 ## Bool
 
-A [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/bool) value of `true` can be represented in SUCC as `true`, `yes`, or `y`. A boolean value of `false` can be represented as `false`, `no`, or `n`. None of these values are case sensitive.
+A [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/bool) value of `true` can be represented in SUCC as `true`, `on`, `yes`, or `y`. A boolean value of `false` can be represented as `false`, `off`, `no`, or `n`. None of these values are case sensitive.
 
 ```
 SUCC is Good: true
 Easy Save is Good: NO
-Goteem: true
+Goteem: on
 ```
 
-<sup> You can choose which way to save bools in with [FileStyle.BoolStyle](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#boolstyle) </sup>
+<sup> You can choose which way to save bools in with [FileStyle.BoolStyle](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#boolstyle) </sup>
 
 ## DateTime
 
