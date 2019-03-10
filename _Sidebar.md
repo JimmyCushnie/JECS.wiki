@@ -4,7 +4,7 @@
 * [Installing](https://github.com/JimmyCushnie/SUCC/wiki/Installing)
 * [Getting Started](https://github.com/JimmyCushnie/SUCC/wiki/Getting-Started)
 * **Advanced Usage**
-    * [Additional DataFile Options](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Options)
+    * [Additional DataFile Functionality](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Functionality)
     * [Utilities](https://github.com/JimmyCushnie/SUCC/wiki/Utilities)
     * [File Style](https://github.com/JimmyCushnie/SUCC/wiki/File-Style)
     * [Adding Custom Base Types](https://github.com/JimmyCushnie/SUCC/wiki/Adding-Custom-Base-Types)

@@ -4,7 +4,7 @@ Currently, SUCC comes in two versions: Standalone (`master` branch) and Unity (`
 
 ### Default Files
 
-To use a [Default File](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Options) in standalone, you send the `DataFile` constructor a string with the complete text of the default file.
+To use a [Default File](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Functionality#default-files) in standalone, you send the `DataFile` constructor a string with the complete text of the default file.
 
 ### Default Path
 
@@ -14,7 +14,7 @@ In standalone, the [Default Path](https://github.com/JimmyCushnie/SUCC/wiki/Util
 
 ### Default Files
 
-[Default File](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Options) in Unity use [TextAsset](https://docs.unity3d.com/Manual/class-TextAsset.html)s. You send the `DataFile` constructor a string with the name of a `.txt` file in any folder called "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html)" inside your project's `Assets` folder.
+[Default File](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Functionality#default-files) in Unity use [TextAsset](https://docs.unity3d.com/Manual/class-TextAsset.html)s. You send the `DataFile` constructor a string with the name of a `.txt` file in any folder called "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html)" inside your project's `Assets` folder.
 
 ### Default Path
 
