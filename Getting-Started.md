@@ -13,7 +13,7 @@ static class Program
 }
 ```
 
-The `Config` DataFile will correspond to a file called `ProgramConfig.succ` in the [default path](https://github.com/JimmyCushnie/SUCC/wiki/Utilities#default-path). If the file doesn't exist already, it will be created.
+The `Config` DataFile will correspond to a file called `ProgramConfig.succ` in the [default path](https://github.com/JimmyCushnie/SUCC/wiki/Utilities#defaultpath). If the file doesn't exist already, it will be created.
 
 You probably want to keep your DataFiles in static variables. They can be created with field initializers, as in the example above.
 

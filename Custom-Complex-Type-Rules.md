@@ -11,7 +11,7 @@ public class Cat
 }
 ```
 
-If I have a `Cat` with `Name = Wiggles`, `Fuzziness = 3.5`, and `Mass = 30`. By default it will be saved like this:
+Say I have a `Cat` with `Name = Wiggles`, `Fuzziness = 3.5`, and `Mass = 30`. By default it will be saved like this:
 
 ```
 cat:

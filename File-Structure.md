@@ -72,7 +72,7 @@ Nesting is a core part of SUCC, and the reason it can represent such a wide vari
 
 * if a data line has a higher indentation level (number of leading spaces) than the one above it, it is a child of the one above it
 * all of the children of a given data line must have the same indentation level
-* a data line cannot have children if it has a value (the exception to this is the [string special case](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types))
+* a data line cannot have children if it has a value (the exception to this is the [string special case](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types#string))
 * all of the children of a given data line must be the same type
 * if the type of children is key lines, all the keys must be unique
 

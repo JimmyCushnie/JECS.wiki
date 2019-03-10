@@ -40,7 +40,7 @@ Integers are whole numbers. There are several C# integer types:
 * [short](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/short)
 * [uint](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/uint)
 * [ulong](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/ulong)
-* [ushort](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/ulong)
+* [ushort](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/ushort)
 * [byte](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/byte)
 * [sbyte](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/sbyte)
 
@@ -81,19 +81,19 @@ Floats also have a few special values:
 
 None of those values are case sensitive.
 
-Note that floats in SUCC do NOT allow scientific notation (i.e. you must use `0.0000001` instead of `1E-07`).
+Note that SUCC does NOT save scientific notation (i.e. it will save `0.0000001` instead of `1E-07`).
 
-## Bool
+## Boolean
 
-A [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/bool) value of `true` can be represented in SUCC as `true`, `on`, `yes`, or `y`. A boolean value of `false` can be represented as `false`, `off`, `no`, or `n`. None of these values are case sensitive.
+A [boolean](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/bool) value of `true` can be represented in SUCC as `true`, `on`, `yes`, or `y`. A boolean value of `false` can be represented as `false`, `off`, `no`, or `n`. None of these values are case sensitive.
 
 ```
 SUCC is Good: true
-Easy Save is Good: NO
-Goteem: on
+Easy Save is Good: NO #dab
+Goteem: yes
 ```
 
-<sup> You can choose which way to save bools in with [FileStyle.BoolStyle](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#boolstyle) </sup>
+<sup> You can choose which way to save bools with [FileStyle.BoolStyle](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#boolstyle) </sup>
 
 ## DateTime
 

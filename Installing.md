@@ -6,7 +6,7 @@ Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest)
 
 ### As .dll
 
-Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), download SUCC.dll and SUCC.xml, and place them wherever you keep your dlls. Add SUCC.[version].dll as an assembly reference in your solution.
+Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), download SUCC.dll and SUCC.xml, and place them wherever you keep your dlls. Add SUCC.dll as an assembly reference in your solution.
 
 ### As Submodule
 
@@ -14,7 +14,7 @@ SUCC works well as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Su
 
 ## For Unity
 
-There are separate SUCC branches which contain a few features specific to the Unity game engine. See [Version Differences](https://github.com/JimmyCushnie/SUCC/wiki/9.-Version-Differences) for details. Please note that SUCC only officially supports Unity 2018.3+.
+There are separate SUCC branches which contain a few features specific to the Unity game engine. See [Version Differences](https://github.com/JimmyCushnie/SUCC/wiki/Version-Differences) for details. Please note that SUCC only officially supports Unity 2018.3+.
 
 ### As .unitypackage
 

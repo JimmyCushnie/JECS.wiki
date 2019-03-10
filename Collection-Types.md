@@ -64,7 +64,7 @@ file.Set("opinions", opinions);
 ```
 opinions:
     -
-        key: -1 # "-1" would be an invalid SUCC key because it begins with "-".
+        key: -1         # "-1" would be an invalid SUCC key because it begins with "-".
         value: not bad
     -
         key: 0

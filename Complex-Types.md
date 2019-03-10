@@ -13,6 +13,8 @@ These members will be saved as child key nodes in the SUCC file, using the name 
 
 See also: [Complex Type Shortcuts](https://github.com/JimmyCushnie/SUCC/wiki/Complex-Type-Shortcuts)
 
+### Example
+
 ```csharp
 using System.Collections.Generic;
 using SUCC;

@@ -1,4 +1,4 @@
-[Base Types](https://github.com/JimmyCushnie/SUCC/wiki/Adding-Custom-Base-Types) are types which have specific logic for turning them into text and back into data again. All other types are composed of base types. SUCC comes with 16 base types, but you can add your own if you need to.
+[Base Types](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types) are types which have specific logic for turning them into text and back into data again. All other types are composed of base types. SUCC comes with 16 base types, but you can add your own if you need to.
 
 To add your type as a custom base type, you need two things:
 
@@ -42,7 +42,7 @@ public class SomeCustomBaseType
             type: typeof(SomeCustomBaseType),
 
             // The parameter of a serializeMethod is always an object. 
-            // That object is guaranteed to be of the correct type.
+            // That object is guaranteed to be of the correct type when SUCC calls it.
             // You can cast it as your type if you need to for the parsing logic.
             serializeMethod: (object SCBT) => SCBT.ToString(),
             parseMethod: (string text) => SomeCustomBaseType.Parse(text)

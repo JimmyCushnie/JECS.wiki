@@ -152,7 +152,7 @@ fullScreen: true
 Similar to Save/Get as Object, you can save and load an entire file as a Dictionary. There are a few restrictions on this, however:
 
 * `TKey` must be a [Base Type](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types)
-* when serialized as a Base Type, each key of the dictionary must follow the [rules for SUCC keys](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure)
+* when serialized as a Base Type, each key of the dictionary must follow the [rules for SUCC keys](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure#key-lines)
 
 ```csharp
 var file = new DataFile("test");

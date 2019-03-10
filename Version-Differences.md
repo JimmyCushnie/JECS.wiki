@@ -14,7 +14,7 @@ In standalone, the [Default Path](https://github.com/JimmyCushnie/SUCC/wiki/Util
 
 ### Default Files
 
-[Default File](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Functionality#default-files) in Unity use [TextAsset](https://docs.unity3d.com/Manual/class-TextAsset.html)s. You send the `DataFile` constructor a string with the name of a `.txt` file in any folder called "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html)" inside your project's `Assets` folder.
+[Default Files](https://github.com/JimmyCushnie/SUCC/wiki/Additional-DataFile-Functionality#default-files) in Unity use [TextAssets](https://docs.unity3d.com/Manual/class-TextAsset.html). You send the `DataFile` constructor a string with the name of a `.txt` file in any folder called "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html)" inside your project's `Assets` folder.
 
 ### Default Path
 

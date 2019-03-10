@@ -109,7 +109,7 @@ Strings:
 ## BoolStyle
 
 *Default:* `BoolStyle.true_false`  
-*Range:* `BoolStyle.true_false`, `BoolStyle.on_off`, `BoolStyle.yes_no`, `BoolStyle.y_n`
+*Range:* `BoolStyle.true_false`, `BoolStyle.on_off`, `BoolStyle.yes_no`, `BoolStyle.y_n`
 
 Bools can be read by SUCC in a couple different ways. See [Base Types#Boolean](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types#Boolean) for more details. This property controls how they are saved.
 
@@ -144,7 +144,7 @@ I hate ice cream: n
 *Default:* `EnumStyle.name`  
 *Range:* `EnumStyle.name`, `EnumStyle.number`
 
-Enums can be read by SUCC as either their name or the number representing their underlying type. See [Base Types#Enum](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types) for more details. This property controls how they are saved.
+Enums can be read by SUCC as either their name or the number representing their underlying type. See [Base Types#Enum](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types#enums) for more details. This property controls how they are saved.
 
 ```csharp
 enum KeyboardStyle
