@@ -6,11 +6,11 @@ Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest)
 
 ### As .dll
 
-Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), download SUCC.[version].dll and SUCC.[version].XML, and place them wherever you keep your dlls. Add SUCC.[version].dll as an assembly reference in your solution.
+Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), download SUCC.dll and SUCC.xml, and place them wherever you keep your dlls. Add SUCC.[version].dll as an assembly reference in your solution.
 
 ### As Submodule
 
-SUCC works well as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules). Add SUCC as a submodule to your repository, then add SUCC.csproj to your solution. Be aware that the master branch is used for development and might be newer than the latest release.
+SUCC works well as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules). Add SUCC as a submodule to your repository, then add SUCC.csproj to your solution. Use the `master` branch for the latest stable release and the `master-dev` branch for the latest commit.
 
 ## For Unity
 
@@ -18,7 +18,7 @@ There are separate SUCC branches which contain a few features specific to the Un
 
 ### As .unitypackage
 
-Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), and download SUCC.[version].unitypackage then import it to Unity using `Assets -> Import Package -> Custom Package`. You can also double click on the .unitypackage file with Unity open.
+Go to the [latest release](https://github.com/JimmyCushnie/SUCC/releases/latest), download SUCC.unitypackage, and import it to Unity using `Assets -> Import Package -> Custom Package`. You can also double click on the .unitypackage file with Unity open.
 
 ### As Unity Package
 
@@ -28,10 +28,8 @@ SUCC supports the [Unity Package Manager](https://docs.unity3d.com/Packages/com.
 1. Add the following line to the `"dependencies"` array: `"com.jimmycushnie.succ": "https://github.com/JimmyCushnie/SUCC.git#unity-package-manager",`. Make sure you do NOT have a comma at the end of the line if it is the last entry in the list. Unlike SUCC, json is quite picky about file formatting.
 1. open Unity and let it download the package.
 
-Note that this will download the latest commit in the [unity-package-manager branch](https://github.com/JimmyCushnie/SUCC/tree/unity-package-manager), which might be newer than the latest release.
+This will download the latest stable release. Use the `unity-package-manager-dev` branch if you'd like to download the latest commit.
 
 ### As Submodule
 
-Add SUCC as a submodule to your repository. The location of the submodule should be in your project's `Assets` folder. Make sure you get the [unity branch](https://github.com/JimmyCushnie/SUCC/tree/unity).
-
-As above, note that the unity branch might be newer than the latest release.
+Add SUCC as a submodule to your repository. The location of the submodule should be in your project's `Assets` folder. Use the `unity` branch for the latest stable release and the `unity-dev` branch for the latest commit.
