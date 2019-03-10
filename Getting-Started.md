@@ -63,6 +63,6 @@ static class Program
 Here's how that works:
 
 * if there's data labeled `example value` in `ProgramConfig.succ`, it will load that data and return it to you
-* if there isn't yet data labeled `example value` in `ProgramConfig.succ`,  it will save `1234` and return you `1234`.
+* if there isn't yet data labeled `example value` in `ProgramConfig.succ`, it will save `1234` and return you `1234`.
 
 This is great because in one line of code you can both load a value from your config file and set a default value if it's missing from the file.

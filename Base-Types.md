@@ -4,7 +4,7 @@ This article covers the rules for all the built-in base types. If you want to ad
 
 ## String
 
-A [string](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/string) is a piece of text. Strings in SUCC are interpreted fairly  literally, where the interpreted string is the same as the value of the  data line. The exception is that if a value's first and last character  are both `"`, the first and last character are trimmed from  the string. This allows you to save strings that have leading or  trailing spaces, since those would otherwise be trimmed when interpreting what the value of the data line is.
+A [string](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/string) is a piece of text. Strings in SUCC are interpreted fairly literally, where the interpreted string is the same as the value of the data line. The exception is that if a value's first and last character are both `"`, the first and last character are trimmed from  the string. This allows you to save strings that have leading or trailing spaces, since those would otherwise be trimmed when interpreting what the value of the data line is.
 
 ```
 # These two values are interpreted exactly the same by SUCC.
@@ -12,7 +12,7 @@ string1: Hello World
 string2: "Hello World"
 ```
 
-<sup>You can make strings always get quoted with [FileStyle.AlwaysQuoteStrings](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#alwaysquotestrings)  </sup>
+<sup>You can make strings always get quoted with [FileStyle.AlwaysQuoteStrings](https://github.com/JimmyCushnie/SUCC/wiki/File-Style#alwaysquotestrings) </sup>
 
 If a string contains newlines, it is serialized in a special way: the data line's value is set to `"""`, each line of the string is made a child data line, and one final data line is added with the value `"""`.
 
@@ -97,7 +97,7 @@ Goteem: on
 
 ## DateTime
 
-[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netframework-4.7.2) values are represented in SUCC with the format `yyyy-MM-dd HH:mm:ss`.  SUCC uses 24 hour time. SUCC DateTimes have only seconds precision. It is  up to the user of the parser whether to interpret a DateTime as UTC or in a local timezone.
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netframework-4.7.2) values are represented in SUCC with the format `yyyy-MM-dd HH:mm:ss`. SUCC uses 24 hour time. SUCC DateTimes have only seconds precision. It is up to your program whether to interpret a DateTime as UTC or in a local timezone; that information is not serialized.
 
 ```
 DateTimeList:

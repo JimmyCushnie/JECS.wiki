@@ -7,7 +7,7 @@ SUCC files are parsed as a list of lines. Some lines contain data, and some line
 
 ## Non-Data Lines
 
-If a line contains no characters, only spaces, or if the first non-space character is the comment indicator `#`,  the line contains no data and is ignored by the data parser. Non-data lines are preserved when the file is modified, however. Take the  following example:
+If a line contains no characters, only spaces, or if the first non-space character is the comment indicator `#`, the line contains no data and is ignored by the data parser. Non-data lines are preserved when the file is modified, however. Take the  following example:
 
 ```
 # TODO: investigate the possibility of funnier numbers
@@ -23,7 +23,7 @@ If SUCC modifies the value of `DontChangeThis`, that is the **only** line that c
 
 ### Key Lines
 
-Key lines represent data indexed by name. A key line  contains a key part and a value part. These are separated by the  character `:`.
+Key lines represent data indexed by name. A key line contains a key part and a value part. These are separated by the character `:`.
 
 All spaces surrounding the `:` character are ignored. All spaces at the beginning and end of the line are ignored.
 
@@ -38,7 +38,7 @@ Keys must conform to the following rules:
 
 ### List Lines
 
-List lines represent data indexed by number or unordered data with no indexing. A list line's first non-space character is `-`. Excluding any spaces between `-`  and the next non-space character and any trailing spaces, the rest of  the line is the value.
+List lines represent data indexed by number or unordered data with no indexing. A list line's first non-space character is `-`. Excluding any spaces between `-` and the next non-space character and any trailing spaces, the rest of  the line is the value.
 
 ### Multi-Line Strings
 

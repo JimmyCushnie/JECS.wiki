@@ -9,7 +9,7 @@ Shortcuts have two use cases:
 
 ## Property Shortcuts
 
-If your type has a static, read-only property that returns a value of  that type, you can use it as a shortcut when writing configuration  files. For example, SUCC will parse the following two lists of [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)  exactly the same:
+If your type has a static, read-only property that returns a value of that type, you can use it as a shortcut when writing configuration files. For example, SUCC will parse the following two lists of [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html) exactly the same:
 
 ```
 Vector List One:
@@ -34,7 +34,7 @@ Vector List Two:
 
 ## Constructor Shortcuts
 
-You can use the constructor of a type as a shortcut when writing it.  To do this, separate the values you want to pass to the constructor with  commas, and encase the value with parenthesis. The following list of  Vector3s is parsed exactly the same as the two above:
+You can use the constructor of a type as a shortcut when writing it. To do this, separate the values you want to pass to the constructor with commas, and encase the value with parenthesis. The following list of Vector3s is parsed exactly the same as the two above:
 
 ```
 # see https://docs.unity3d.com/ScriptReference/Vector3-ctor.html
@@ -46,14 +46,14 @@ Vector List Three:
 
 Note that the parameters of constructors used in shortcuts must be of base types.
 
-Constructor shortcuts are a little finicky, because a type can have multiple constructors. SUCC uses the following rules to determine which  constructor to use with a constructor shortcut:
+Constructor shortcuts are a little finicky, because a type can have multiple constructors. SUCC uses the following rules to determine which constructor to use with a constructor shortcut:
 
 * if the type has only one constructor, that constructor is used
 * if the type has more than one constructor, the first constructor with the same number of parameters as those used in the shortcut is used.
 
 ## Method Shortcuts
 
-If your type has a static method which returns a value of that type,  you can use it as a shortcut and pass it parameters in the same way as  constructor shortcuts. Consider the following class:
+If your type has a static method which returns a value of that type, you can use it as a shortcut and pass it parameters in the same way as constructor shortcuts. Consider the following class:
 
 ```
 public class Example
