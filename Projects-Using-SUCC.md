@@ -2,8 +2,9 @@ If you've made something using SUCC, please [add it](https://github.com/JimmyCus
 
 ## Projects
 
+**[Logic World](https://logicworld.net/)**  
+The ultimate circuit simulator, and the game SUCC was created for.
+
 **[Piper's Quest](https://jimmycushnie.itch.io/pipers-quest)**  
 Jungle adventure game about a superpowered scientist sidekick. Made for Ludum Dare 43.
 
-**Unannounced Project from Mouse Hat Games**  
-The game SUCC was created for. Coming soon!
