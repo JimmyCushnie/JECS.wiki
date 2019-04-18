@@ -44,7 +44,7 @@ Vector List Three:
     - (1, 1, 1)
 ```
 
-Note that the parameters of constructors used in shortcuts must be of base types.
+Note that the parameters of constructors used in shortcuts must be of [base types](https://github.com/JimmyCushnie/SUCC/wiki/Base-Types).
 
 Constructor shortcuts are a little finicky, because a type can have multiple constructors. SUCC uses the following rules to determine which constructor to use with a constructor shortcut:
 
