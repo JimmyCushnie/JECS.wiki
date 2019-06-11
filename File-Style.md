@@ -1,6 +1,6 @@
 SUCC files have [pretty flexible formatting](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure). `SUCC.FileStyle` is a class that allows you to customize the format, or "style", of data that is saved. This does NOT affect what the data is when it is loaded again, it only changes how the file looks when you open it with a text editor.
 
-Each `DataFile` has a `FileStyle`. This can be set the `DataFile` constructor or after the fact. If you don't specify a style for your file, it will use `FileStyle.Default` (which you can modify if you want).
+Each `DataFile` has a `FileStyle`. This can be set in the `DataFile` constructor or after the object has been created. If you don't specify a style for your file, it will use `FileStyle.Default` (which you can modify if you want).
 
 ## IndentationInterval
 
