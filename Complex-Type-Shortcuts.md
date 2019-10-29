@@ -55,7 +55,7 @@ Constructor shortcuts are a little finicky, because a type can have multiple con
 
 If your type has a static method which returns a value of that type, you can use it as a shortcut and pass it parameters in the same way as constructor shortcuts. Consider the following class:
 
-```
+```csharp
 public class Example
 {
     public List<int> Numbers = new List<int>();
