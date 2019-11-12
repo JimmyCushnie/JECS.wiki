@@ -11,7 +11,7 @@ SUCC is a tool for saving and loading C# data as text. It is designed with video
 The benefits of SUCC do come with some drawbacks.
 
 * **SUCC is not fast.**<sup>1</sup> SUCC makes heavy use of reflection in order to gracefully handle whatever type of data is thrown at it. In particular, working with non-array collections will compile generic methods at runtime. SUCC is fast enough for its intended usage in configuration files, but if you need to save megabytes of data, it is not ideal.
-* **SUCC is not type safe.** SUCC will happily save a value as an int and then later load it as a string. This is the cost of SUCC's lean file formatting; there's no room for specifying the type. Thankfully, this is rarely an issue; typically, you will know what the type is when you save a value, so you know what type to load it as in the future.
+* **SUCC is not type safe.** SUCC will happily save a value as an int and then later load it as a string. This is the cost of SUCC's lean file formatting; there's no room for specifying the type. However, this is rarely an issue: when you save a value, you know what type it is, so you know what type to load it as in the future.
 * **SUCC is not portable.** SUCC is intended for programs that load and save their own data. Saving data with one program that uses SUCC does not guarantee that another program using SUCC can load that same data.
 
 ------
