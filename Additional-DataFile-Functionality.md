@@ -62,6 +62,14 @@ var file = new ReadOnlyDataFile("test", autoReload: true);
 file.OnAutoReload += () => Console.WriteLine("test file was changed");
 ```
 
+## FilePath and FileName
+
+Respectively, these properties refer to the path and name of the file on disk. `FileName` will not include a file extension.
+
+## SizeOnDisk
+
+Returns the size of the file on disk in bytes.
+
 ## DeleteKey()
 
 `DataFile.DeleteKey(string key)` will delete all the data under the key `key` in the file.
@@ -72,7 +80,22 @@ file.OnAutoReload += () => Console.WriteLine("test file was changed");
 
 `DataFile.GetRawLines()` returns an array of strings, each corresponding to a line in the file as it exists in memory. None of the strings will contain newline characters.
 
-## GetTopLevelKeys()
+## GetAtPath() and SetAtPath()
+
+These functions allow you to get and set data at nested paths within the file.
+
+```csharp
+var file = new DataFile("example");
+file.SetAtPath(69, "a", "b", "c");
+```
+
+```
+a:
+    b:
+        c: 69
+```
+
+## GetTopLevelKeysInOrder()
 
 Returns a string array containing each [top-level key](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) in the file. 
 
@@ -92,9 +115,13 @@ position:
 
 would return an array containing `"item1"`, `"list of things that suck"`, and `"position"`.
 
+## TopLevelKeys
+
+This is like `GetTopLevelKeysInOrder()` except it returns an `IReadOnlyCollection<string>` rather than a `string[]`. As the naming implies, `TopLevelKeys` is not guaranteed to be in the same order as they appear in the file. However, it is much faster than `GetTopLevelKeysInOrder`.
+
 ## KeyExists(string key)
 
-Returns a boolean value to test if a top-level key exists in the file. Similar to calling `GetTopLevelKeys().Contains(string key)` but it's slightly faster.
+Returns a boolean value to test if a top-level key exists in the file. Similar to calling `TopLevelKeys.Contains(string key)` but it's slightly faster.
 
 ## Save/Get as Object
 
@@ -157,7 +184,7 @@ Similar to Save/Get as Object, you can save and load an entire file as a Diction
 ```csharp
 var file = new DataFile("test");
 
-var dicc = new Dictionary<string, int>()
+var dicc = new Dictionary<string, float>()
 {
     ["genitals to mouth"] = 69,
     ["butt to back of head"] = 96,
@@ -178,7 +205,7 @@ fraction of the history of the universe that you, personally, will get to experi
 You can later retrieve the saved dictionary with 
 
 ```csharp
-file.GetAsDictionary<string, int>();
+file.GetAsDictionary<string, float>();
 ```
 
 ## Non-Generic Methods
@@ -186,3 +213,14 @@ file.GetAsDictionary<string, int>();
 There are non-generic versions of `Get`, `Set`, `SaveAsObject`, and `SaveAsDictionary`. With these non-generic versions, you pass them a `System.Type` value instead of passing the type through generics.
 
 You will probably never need to use these methods. Use the generics wherever possible; they make for much neater code.
+
+## MemoryDataFile and MemoryReadOnlyDataFile
+
+These are versions of `DataFile` and `ReadOnlyDataFile` which do NOT correspond to actual files on disk; rather, they exist only in program memory. Their functionality is otherwise identical to `DataFile` and `ReadOnlyDataFile` except that they don't have various members that relate to disk usage like `AutoReload` and `FileName`.
+
+Memory files have two use cases:
+
+* when you want to read a SUCC file within a zipped folder - [Logic World](https://logicworld.net/) uses this in its modding system
+* when you want to test the functionality of DataFiles without writing anything to disk - [SUCC's unit tests](https://github.com/JimmyCushnie/SUCC/tree/master/SUCC.Tests) do this
+
+Both memory file types have a `ConvertToFileOnDisk` method which will save the file to disk.

@@ -11,6 +11,8 @@ SUCC will save all the members of a complex type that meet the following criteri
 
 These members will be saved as child key nodes in the SUCC file, using the name of the member for the key.
 
+Note that SUCC can only save complex types which have a parameterless constructor, as it needs this to create the empty types that it then fills with reflection.
+
 See also: [Complex Type Shortcuts](https://github.com/JimmyCushnie/SUCC/wiki/Complex-Type-Shortcuts)
 
 ### Example

@@ -64,13 +64,22 @@ Floating point types are numbers which can have a decimal place in them. There a
 * [double](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/double)
 * [decimal](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/decimal)
 
-They consist of two parts: an integer part, which follows the rules described above, and an optional subsequent fractional part, which consists of a decimal place `.` character followed by more digits.
+They consist of two parts: an integer part, which follows the rules described above, and an optional subsequent fractional part, which consists of a decimal place `.` character followed by more digits:
 
 ```
 FloatList:
     - 1.0
     - -2.7
     - 3333333333333333.33333
+```
+
+Rational floats can be written using the `/` divisor sign, with one float on each side:
+
+```
+RationalFloatList:
+	- 1/3
+	- 7/4
+	- 22 / 7 # whitespace on either side of the divisor is ignored
 ```
 
 Floats also have a few special values:
