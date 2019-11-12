@@ -216,11 +216,11 @@ You will probably never need to use these methods. Use the generics wherever pos
 
 ## MemoryDataFile and MemoryReadOnlyDataFile
 
-These are versions of `DataFile` and `ReadOnlyDataFile` which do NOT correspond to actual files on disk; rather, they exist only in program memory. Their functionality is otherwise identical to `DataFile` and `ReadOnlyDataFile` except that they don't have various members that relate to disk usage like `AutoReload` and `FileName`.
+These are versions of `DataFile` and `ReadOnlyDataFile` which do not correspond to actual files on disk; rather, they save and load data in program memory. They function identically to `DataFile` and `ReadOnlyDataFile` except that they are missing members which relate to disk storage like `AutoReload` and `FileName`.
 
 Memory files have two use cases:
 
 * when you want to read a SUCC file within a zipped folder - [Logic World](https://logicworld.net/) uses this in its modding system
 * when you want to test the functionality of DataFiles without writing anything to disk - [SUCC's unit tests](https://github.com/JimmyCushnie/SUCC/tree/master/SUCC.Tests) do this
 
-Both memory file types have a `ConvertToFileOnDisk` method which will save the file to disk.
+Both memory file types have a `ConvertToFileOnDisk()` method which will save the file to disk.
