@@ -21,11 +21,10 @@ In standalone, the [Default Path](https://github.com/JimmyCushnie/SUCC/wiki/Util
 In Unity, the [Default Path](https://github.com/JimmyCushnie/SUCC/wiki/Utilities#defaultpath) follows these rules unless you change it:
 
 * in the editor, it refers to a folder called `Game` next to your project's `Assets` folder
-* in Windows, Mac and Linux builds, it refers to the same directory as the built executable
-* in WebGL, it's the string `GameData` - see the next section
+* in standalone builds, it refers to the same directory as the built executable
 
-### WebGL Support
+### Platform Support
 
-The Unity SUCC version has full support for saving data in WebGL. It is mainly so that if you build a desktop game using SUCC, you don't need to change that code if you want to have a WebGL version.
+SUCC for Unity supports Windows, Mac OS, and Linux builds.
 
-The only way for a Unity program to locally save/load data in WebGL is with [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html). SUCC will use [PlayerPrefs.SetString](https://docs.unity3d.com/ScriptReference/PlayerPrefs.SetString.html) to save its data, where the key is the path of the `DataFile` and the value is the raw text of that file.
+Versions of SUCC before v1.1 supported WebGL, but this has been deprecated.
