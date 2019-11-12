@@ -80,21 +80,6 @@ Returns the size of the file on disk in bytes.
 
 `DataFile.GetRawLines()` returns an array of strings, each corresponding to a line in the file as it exists in memory. None of the strings will contain newline characters.
 
-## GetAtPath() and SetAtPath()
-
-These functions allow you to get and set data at nested paths within the file.
-
-```csharp
-var file = new DataFile("example");
-file.SetAtPath(69, "a", "b", "c");
-```
-
-```
-a:
-    b:
-        c: 69
-```
-
 ## GetTopLevelKeysInOrder()
 
 Returns a string array containing each [top-level key](https://github.com/JimmyCushnie/SUCC/wiki/File-Structure) in the file. 
@@ -122,6 +107,21 @@ This is like `GetTopLevelKeysInOrder()` except it returns an `IReadOnlyCollectio
 ## KeyExists(string key)
 
 Returns a boolean value to test if a top-level key exists in the file. Similar to calling `TopLevelKeys.Contains(string key)` but it's slightly faster.
+
+## GetAtPath() and SetAtPath()
+
+These functions allow you to get and set data at nested paths within the file.
+
+```csharp
+var file = new DataFile("example");
+file.SetAtPath(69, "a", "b", "c");
+```
+
+```
+a:
+    b:
+        c: 69
+```
 
 ## Save/Get as Object
 
