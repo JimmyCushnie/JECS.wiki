@@ -1,11 +1,11 @@
 Complex Type Shortcuts allow you to write data more concisely in your configuration files. SUCC will never save shortcuts, it will only read them.
 
-Usually, [Complex Types](https://github.com/JimmyCushnie/SUCC/wiki/Complex-Types) are serialized in a file as a parent node with no value, and all their data is contained in children nodes. Shortcuts are written by removing all the children and giving that node a value.
+Usually, [Complex Types](https://github.com/JimmyCushnie/SUCC/wiki/Complex-Types) are serialized in a file as a parent node with no value, and all their data is contained in child nodes. Shortcuts are written by removing all the children and giving that node a value.
 
 Shortcuts have two use cases:
 
-* shortcuts are easier to write that manually defining each property of a complex type
-* shortcuts can be used to set properties that SUCC can otherwise not access, like readonly fields or get-only properties
+* Shortcuts are easier to write that manually defining each property of a complex type
+* Shortcuts can be used to set properties that SUCC can otherwise not access, like readonly fields or get-only properties
 
 ## Property Shortcuts
 
@@ -100,10 +100,10 @@ If SUCC detects a shortcut, but the given shortcut does not match any of the oth
 
 Give your type a static method called "Shortcut" which 
 
-* accepts a single string as its parameters
-* returns the same type it is a part of
+* Accepts a single string as its parameters
+* Returns the same type it is a part of
 
-This method will be used by SUCC to parse the file.
+This method will be used by SUCC to parse the data.
 
 ```csharp
 public class Cat
