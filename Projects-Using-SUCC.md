@@ -18,5 +18,5 @@ Easy cross-platform data saving and loading for Unity
 
 ## Utilities
 
-**[simushell](https://github.com/Ruthenic/simushell)**
+**[simushell](https://github.com/Ruthenic/simushell)**  
 Simulation of a Linux-like shell for Linux with filesystem access
