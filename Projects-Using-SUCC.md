@@ -15,3 +15,8 @@ Extension for SUCC that lets you save and load data without using any magic stri
 
 **[PersistentData](https://github.com/JimmyCushnie/PersistentData)**  
 Easy cross-platform data saving and loading for Unity
+
+## Utilities
+
+**[simushell](https://github.com/Ruthenic/simushell)**
+Simulation of a Linux-like shell for Linux with filesystem access
