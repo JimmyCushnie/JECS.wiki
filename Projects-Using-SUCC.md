@@ -20,3 +20,6 @@ Easy cross-platform data saving and loading for Unity
 
 **[simushell](https://github.com/Ruthenic/simushell)**  
 Simulation of a Linux-like shell for Linux with filesystem access
+
+**[TF Visualizer](https://store.steampowered.com/app/1551180/TF_Visualizer/)**  
+The TF Visualizer is an audio visualizer that connects to Spotify and uses the album art to make colour palettes.
