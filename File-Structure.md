@@ -57,7 +57,7 @@ Multi-line strings are a special case and don't fit into the rules for the rest 
 
 ### Data Line Comments
 
-If a data line contains the comment indicator `#`, that character and everything after it is ignored -- **unless** the `#` is immediately preceded by a `\`. The sequence `\#`, known as a "comment escape", is parsed as just the character `#`:
+If a data line contains the comment indicator `#`, that character and everything after it is ignored -- **unless** the `#` is immediately preceded by a `\`. The sequence `\#`, known as a "comment escape", is parsed as just the character `#`.
 
 ```
 string1: hello # this is a comment
