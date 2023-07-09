@@ -57,14 +57,16 @@ Multi-line strings are a special case and don't fit into the rules for the rest 
 
 ### Data Line Comments
 
-If a data line contains the comment indicator `#`, that character and everything after it is ignored. **However**, data line comments can be escaped by placing a `\` before them. See the following example:
+If a data line contains the comment indicator `#`, that character and everything after it is ignored -- **unless** the `#` is immediately preceded by a `\`. The sequence `\#`, known as a "comment escape", is parsed as just the character `#`:
 
 ```
 string1: hello # this is a comment
 string2: hello \# this is still part of the string # THIS is a comment
 ```
 
-Note that `\` does not escape any other control characters.
+When parsed, `string1` will have the value `hello`, and `string2` will have the value `hello # this is still part of the string`.
+
+Note that `\` does not escape any other control characters, including itself. For example, to encode the string `\#`, you use `\\#`.
 
 ## Nesting
 
