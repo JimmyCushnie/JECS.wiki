@@ -180,7 +180,7 @@ If `AlwaysArrayDictionaries` is false, dictionaries will only be saved as arrays
 ```csharp
 var dicc = new Dictionary<int, string>()
 {
-    [69] = "sex lmao",
+    [69] = "ayy lmao",
     [10] = "decimal is a very in-tens base",
     [22] = "a bomb-ass Taylor Swift song",
 };
@@ -189,7 +189,7 @@ var dicc = new Dictionary<int, string>()
 ```
 # This file was saved with AlwaysArrayDictionaries set to false.
 dicc:
-    69: sex lmao
+    69: ayy lmao
     10: decimal is a very in-tens base
     22: a bomb-ass Taylor Swift song
 ```
@@ -199,7 +199,7 @@ dicc:
 dicc:
     -
         key: 69
-        value: sex lmao
+        value: ayy lmao
     -
         key: 10
         value: decimal is a very in-tens base
